@@ -2,7 +2,7 @@
 
 This repository provides a ready-to-use Google Colab notebook for running **Ming-Image 0.2 Design** powered by ComfyUI. Using T4-friendly `int8_convrot` quantized checkpoints and the **Ling Mini 2.0** text encoder, you can generate print-ready posters with crisp typography, create native transparent RGBA PNGs, and edit single or multiple images (up to 8 images at once) in just 12 steps—completely free on a Google Colab T4 GPU.
 
-**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=soon)
+**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=MPtau1WMAC8)
 
 **🚀 Run in Colab:** [Open Google Colab Notebook](https://colab.research.google.com/drive/1FdBW49utHrLBZaJmCitLLLU5yIvrJ83K?usp=sharing)
 
